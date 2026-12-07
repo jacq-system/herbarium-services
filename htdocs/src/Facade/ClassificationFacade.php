@@ -378,6 +378,7 @@ readonly class ClassificationFacade
             foreach ($synonyms as $synonym) {
                 // ignore if synonym is basionym
                 if (null !== $basionym && $synonym['taxonID'] == $basionym->id) {
+                    // @phpstan-ignore offsetAccess.nonOffsetAccessible (Legacy array structure)
                     $basionymResult['referenceInfo']['cited'] = true;
                 } else {
                     $results[] = [

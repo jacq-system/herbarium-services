@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace App\Controller\V1;
 
-use App\Exception\DataInconsistencyException;
 use FOS\RestBundle\Controller\AbstractFOSRestController;
+use JACQ\Exception\DataInconsistencyException;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;

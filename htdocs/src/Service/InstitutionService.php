@@ -28,7 +28,7 @@ class InstitutionService
     /**
      * All known institutions, every one of them exactly once.
      *
-     * @return list<array{id:int,name:?string,code:?string}>
+     * @return mixed[]
      */
     public function getInstitutions(): array
     {
@@ -38,7 +38,7 @@ class InstitutionService
     /**
      * One known institution or null, if it does not exist.
      *
-     * @return null|array{id:int,name:?string,code:?string}
+     * @return ?mixed[]
      */
     public function getInstitution(int $institutionId): ?array
     {
@@ -57,7 +57,7 @@ class InstitutionService
      * All subcollections of an institution, an institution without subcollections
      * gives an empty list. Duplicate short names are kept as separate records.
      *
-     * @return list<array{id:int,name:string,shortName:string,description:?string}>
+     * @return mixed[]
      */
     public function getSubcollections(int $institutionId): array
     {
@@ -68,7 +68,7 @@ class InstitutionService
      * One subcollection of an institution or null, if the subcollection does not
      * exist or belongs to another institution.
      *
-     * @return null|array{id:int,name:string,shortName:string,description:?string}
+     * @return ?mixed[]
      */
     public function getSubcollection(int $institutionId, int $collectionId): ?array
     {

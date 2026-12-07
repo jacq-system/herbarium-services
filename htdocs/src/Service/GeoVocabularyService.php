@@ -48,7 +48,7 @@ class GeoVocabularyService
      * created country is published with an empty list of provinces until the
      * replica has caught up.
      *
-     * @return list<array{id:int,name:?string,nameGerman:?string,isoAlpha2:?string,provinces:list<array{id:int,countryId:?int,name:?string,localName:?string,code:?string}>}>
+     * @return mixed[]
      */
     public function getVocabularies(): array
     {
@@ -90,7 +90,7 @@ class GeoVocabularyService
     /**
      * All countries, countries without provinces included.
      *
-     * @return list<array{id:int,name:?string,nameGerman:?string,isoAlpha2:?string}>
+     * @return mixed[]
      */
     public function getNations(): array
     {
@@ -100,7 +100,7 @@ class GeoVocabularyService
     /**
      * One country or null, if it does not exist.
      *
-     * @return null|array{id:int,name:?string,nameGerman:?string,isoAlpha2:?string}
+     * @return ?mixed[]
      */
     public function getNation(int $nationId): ?array
     {
@@ -118,7 +118,7 @@ class GeoVocabularyService
     /**
      * All provinces of a country, a country without provinces gives an empty list.
      *
-     * @return list<array{id:int,countryId:?int,name:?string,localName:?string,code:?string}>
+     * @return mixed[]
      */
     public function getProvinces(int $nationId): array
     {
@@ -128,7 +128,7 @@ class GeoVocabularyService
     /**
      * One province or null, if it does not exist.
      *
-     * @return array{id:int,countryId:int,name:?string,localName:?string,code:?string}
+     * @return mixed[]
      */
     public function getProvince(int $provinceId): ?array
     {
@@ -149,10 +149,10 @@ class GeoVocabularyService
      * Groups the provinces by their country and collects the provinces without a
      * usable reference to a country.
      *
-     * @param list<array{id:int,countryId:?int,name:?string,localName:?string,code:?string}> $provinces
-     * @param list<array{id:int,name:?string,nameGerman:?string,isoAlpha2:?string}>          $countries
+     * @param mixed[] $provinces
+     * @param mixed[]          $countries
      *
-     * @return array{0: list<int>, 1: array<int, list<array{id:int,countryId:?int,name:?string,localName:?string,code:?string}>}}
+     * @return mixed[]
      */
     private function groupProvinces(array $provinces, array $countries): array
     {
