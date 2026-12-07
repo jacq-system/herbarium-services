@@ -150,7 +150,7 @@ class GeoVocabularyService
      * usable reference to a country.
      *
      * @param mixed[] $provinces
-     * @param mixed[]          $countries
+     * @param mixed[] $countries
      *
      * @return mixed[]
      */
