@@ -1,4 +1,4 @@
-FROM ghcr.io/jacq-system/symfony-base:main@sha256:4d75ff63ac9801ecd7a734997d545d9e7373cb547c6742799e95cbd1d80dd447
+FROM ghcr.io/jacq-system/symfony-base:main@sha256:beff1994a67679e1e77862b789ca47aadc84c4eb2b9a1faf6e4073246b149b91
 LABEL org.opencontainers.image.source=https://github.com/jacq-system/symfony
 LABEL org.opencontainers.image.description="JACQ herbarium service Symfony"
 ARG GIT_TAG
